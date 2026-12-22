@@ -239,6 +239,7 @@ To connect to the Touch Display:
 . Insert the other end of the FFC into the port chosen in Step 1, then slide the retaining clip back into place.
 . Reference the table below and set the jumpers that correspond to the overlay entry you created in Step 1.
 +
+.Touch Display jumper settings by Compute Module and IO board
 [cols="1,2,2"]
 |===
 |Display |Board |Action
@@ -314,7 +315,7 @@ Raspberry Pi OS _Bookworm_ and later include the **Squeekboard on-screen keyboar
 
 With Touch Display, this keyboard automatically appears when you can enter text. It automatically disappears when you can't.
 
-For applications that don't support text entry detection, you can manually show or hide the keyboard by selecting the keyboard icon at the top-right of the taskbar.
+For applications that don't support text entry detection, you can manually show or hide the keyboard by selecting the keyboard icon at the top-right corner of the taskbar.
 
 To always show, or to always disable, the on-screen keyboard using the Raspberry Pi graphical interface:
 
@@ -409,6 +410,7 @@ To modify the Device Tree overlay in the boot configuration:
 
 The `vc4-kms-dsi-7inch` overlay supports the following options:
 
+.Device tree options for `vc4-kms-dsi-7inch`
 [cols="1,2", options="header"]
 
 |===

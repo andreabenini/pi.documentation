@@ -22,7 +22,7 @@ If you've connected an audio device through the jack on the back of a Raspberry 
 +
 To change the audio output destination through the desktop:
 +
-. Right-click the volume icon in the top-right corner of the system tray on your desktop. This opens the audio output selector.
+. Right-click the volume icon in the top-right corner of the taskbar. This opens the audio output selector.
 . Select the audio output of the device that you want to use.
 CLI::
 . *List your audio devices.* Open the Terminal on your Raspberry Pi and then run the following command:
@@ -56,7 +56,7 @@ A device profile defines how an audio device is configured and what capabilities
 [tabs]
 ======
 Desktop::
-. Right-click the volume icon in the top-right corner of the system tray on your desktop.
+. Right-click the volume icon in the top-right corner of the taskbar.
 . Select *Device Profiles*.
 . Choose from one of the following options:
 ** *Off.* Turns off audio output for the Raspberry Pi.
@@ -139,7 +139,7 @@ On systems without a desktop environment (running in console mode), display sett
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Screens* tab in the left-side menu.
 . Select the screen that you want to configure by one of the following methods:
 ** Right-click the box representing the screen that you want to configure.
@@ -193,7 +193,7 @@ You can configure screen blanking through the desktop GUI, using the `raspi-conf
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and go to *Preferences > Control Centre*.
 . Open the *Display* tab in the left-side menu.
 . Use the toggle to turn *Screen Blanking* on or off.
 +
@@ -243,7 +243,7 @@ $ cat /sys/module/kernel/parameters/consoleblank
 You can change the screen blanking timeout by editing the `autostart` file in `/home/<username>/.config/labwc`:
 
 . In a text editor, open `/home/<username>/.config/labwc/autostart`, replacing `<username>` with your actual username.
-. Edit `timeout 600` to the appropriate timeout in seconds (for example, `timeout=300` for 5 minutes). The minimmum timeout is one second.
+. Edit `timeout 600` to the appropriate timeout in seconds (for example, `timeout 300` for 5 minutes). The minimum timeout is one second.
 . Save the file and exit the editor.
 . Reboot your Raspberry Pi for the change to take effect.
 
@@ -300,7 +300,7 @@ You can configure your Raspberry Pi to show an onscreen keyboard and choose whic
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Display* tab in the left-side menu.
 . Choose one of the following options from the *On-screen keyboard* dropdown menu:
 ** *Enabled always*, which means the keyboard is always onscreen.
